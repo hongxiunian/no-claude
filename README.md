@@ -1,5 +1,7 @@
 # NO CLAUDE
 
+**[English](#) | [简体中文](README.zh.md)**
+
 [![License: CC0 1.0](https://img.shields.io/badge/License-CC0_1.0-blue.svg)](LICENSE)
 
 **KNOWLEDGE FOR ALL.**
