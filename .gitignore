@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Working files
+*.jpg
+*.jpeg
+*.png
+NO-CLAUDE-CONTEXT.md
+
+# Temporary files
+*.tmp
+*.bak
+*~
